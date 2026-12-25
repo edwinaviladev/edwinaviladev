@@ -1,0 +1,85 @@
+<svg width="900" height="184" viewBox="0 0 900 184" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pillarsTitle pillarsDesc">
+  <title id="pillarsTitle">Core Engineering Pillars</title>
+  <desc id="pillarsDesc">Three core engineering capabilities: Type-Safe Backend APIs, AI-Agent Native Velocity, and Production Data and Delivery.</desc>
+
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="0" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#080B10"/>
+    </linearGradient>
+    <linearGradient id="blueBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3178C6"/>
+      <stop offset="100%" stop-color="#79C0FF"/>
+    </linearGradient>
+    <linearGradient id="pinkBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EC1F64"/>
+      <stop offset="100%" stop-color="#FF7B9C"/>
+    </linearGradient>
+    <linearGradient id="greenBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <!-- CARD 1: Type-Safe Backend Systems -->
+  <g transform="translate(1, 1)">
+    <rect x="0" y="0" width="288" height="182" rx="14" fill="url(#pBg)" stroke="#21262D" stroke-width="1.5"/>
+    <rect x="18" y="0" width="84" height="3" rx="1.5" fill="url(#blueBar)"/>
+    <rect x="20" y="22" width="36" height="36" rx="9" fill="#0D2038" stroke="#3178C6" stroke-opacity="0.5"/>
+    <!-- Server / API Layers Vector Icon -->
+    <path d="M38 30L47 34.5L38 39L29 34.5L38 30Z" stroke="#79C0FF" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M29 39.5L38 44L47 39.5" stroke="#79C0FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M29 44.5L38 49L47 44.5" stroke="#3178C6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="20" y="80" class="sans" font-size="15.5" font-weight="800" fill="#F0F6FC">Type-Safe Backend APIs</text>
+    <text x="20" y="102" class="sans" font-size="11.5" fill="#8B949E">Clean REST services with strict TS</text>
+    <text x="20" y="119" class="sans" font-size="11.5" fill="#8B949E">contracts, modular NestJS design,</text>
+    <text x="20" y="136" class="sans" font-size="11.5" fill="#8B949E">and proven Express.js foundations.</text>
+
+    <line x1="20" y1="150" x2="268" y2="150" stroke="#1B202A" stroke-width="1"/>
+    <text x="20" y="167" class="mono" font-size="10.2" font-weight="600" fill="#79C0FF">TS · Node.js · Express · NestJS</text>
+  </g>
+
+  <!-- CARD 2: Agent-Native Engineering -->
+  <g transform="translate(306, 1)">
+    <rect x="0" y="0" width="288" height="182" rx="14" fill="url(#pBg)" stroke="#331824" stroke-width="1.5"/>
+    <rect x="18" y="0" width="84" height="3" rx="1.5" fill="url(#pinkBar)"/>
+    <rect x="20" y="22" width="36" height="36" rx="9" fill="#270A17" stroke="#EC1F64" stroke-opacity="0.6"/>
+    <!-- Terminal + AI Spark Vector Icon -->
+    <path d="M29 35L34 40L29 45" stroke="#FF6B98" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="36" y1="45" x2="43" y2="45" stroke="#FF6B98" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M45 30L46.3 33.2L49.5 34.5L46.3 35.8L45 39L43.7 35.8L40.5 34.5L43.7 33.2L45 30Z" fill="#EC1F64"/>
+
+    <text x="20" y="80" class="sans" font-size="15.5" font-weight="800" fill="#F0F6FC">Agent-Native Velocity</text>
+    <text x="20" y="102" class="sans" font-size="11.5" fill="#8B949E">Orchestrating autonomous coding</text>
+    <text x="20" y="119" class="sans" font-size="11.5" fill="#8B949E">agents (Antigravity, IDE &amp; CLI) to</text>
+    <text x="20" y="136" class="sans" font-size="11.5" fill="#8B949E">ship, refactor, and verify faster.</text>
+
+    <line x1="20" y1="150" x2="268" y2="150" stroke="#1B202A" stroke-width="1"/>
+    <text x="20" y="167" class="mono" font-size="10.2" font-weight="600" fill="#FF6B98">Antigravity · Autonomous Agents</text>
+  </g>
+
+  <!-- CARD 3: Data, Infra & Fullstack Readiness -->
+  <g transform="translate(611, 1)">
+    <rect x="0" y="0" width="288" height="182" rx="14" fill="url(#pBg)" stroke="#21262D" stroke-width="1.5"/>
+    <rect x="18" y="0" width="84" height="3" rx="1.5" fill="url(#greenBar)"/>
+    <rect x="20" y="22" width="36" height="36" rx="9" fill="#072219" stroke="#10B981" stroke-opacity="0.5"/>
+    <!-- Database Cylinder Vector Icon -->
+    <ellipse cx="38" cy="33" rx="8.5" ry="3.5" stroke="#34D399" stroke-width="1.7"/>
+    <path d="M29.5 33V40C29.5 41.93 33.3 43.5 38 43.5C42.7 43.5 46.5 41.93 46.5 40V33" stroke="#34D399" stroke-width="1.7"/>
+    <path d="M29.5 40V46.5C29.5 48.43 33.3 50 38 50C42.7 50 46.5 48.43 46.5 46.5V40" stroke="#10B981" stroke-width="1.7"/>
+
+    <text x="20" y="80" class="sans" font-size="15.5" font-weight="800" fill="#F0F6FC">Data &amp; Fullstack Ready</text>
+    <text x="20" y="102" class="sans" font-size="11.5" fill="#8B949E">Relational SQL modeling, Redis</text>
+    <text x="20" y="119" class="sans" font-size="11.5" fill="#8B949E">caching, Dockerized workflows, and</text>
+    <text x="20" y="136" class="sans" font-size="11.5" fill="#8B949E">seamless React + TS integration.</text>
+
+    <line x1="20" y1="150" x2="268" y2="150" stroke="#1B202A" stroke-width="1"/>
+    <text x="20" y="167" class="mono" font-size="10.2" font-weight="600" fill="#34D399">Postgres · Redis · Docker · React</text>
+  </g>
+</svg>

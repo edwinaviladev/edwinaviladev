@@ -1,0 +1,241 @@
+<svg width="900" height="392" viewBox="0 0 900 392" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="bentoTitle bentoDesc">
+  <title id="bentoTitle">Edwin Avila — TypeScript Profile and AI-Augmented Engineering Bento</title>
+  <desc id="bentoDesc">Bento grid featuring Edwin's TypeScript and NestJS engineering profile, autonomous coding agent workflow with Antigravity, and backend specialization roadmap.</desc>
+
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#090C11"/>
+    </linearGradient>
+    <linearGradient id="leftBorder" x1="0" y1="0" x2="466" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3178C6" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#21262D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EC1F64" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="rightTopBorder" x1="483" y1="0" x2="899" y2="189" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EC1F64" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#21262D" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="rightBotBorder" x1="483" y1="203" x2="899" y2="391" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#21262D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#3178C6" stop-opacity="0.65"/>
+    </linearGradient>
+    <radialGradient id="agentGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#EC1F64" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#EC1F64" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes blink {
+      0%, 48% { opacity: 1; }
+      50%, 96% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes flowDash {
+      to { stroke-dashoffset: -20; }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { stroke-opacity: 0.55; }
+      50% { stroke-opacity: 1; }
+    }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
+    .flow { stroke-dasharray: 5 5; animation: flowDash 1.1s linear infinite; }
+    .agentBox { animation: nodeGlow 2.6s ease-in-out infinite; }
+    .liveDot { animation: statusPulse 2s ease-in-out infinite; }
+  </style>
+
+  <!-- ========================================================= -->
+  <!-- LEFT CARD: TypeScript / NestJS IDE Window                 -->
+  <!-- ========================================================= -->
+  <rect x="1" y="1" width="466" height="390" rx="14" fill="url(#cardBg)" stroke="url(#leftBorder)" stroke-width="1.5"/>
+
+  <!-- IDE Titlebar -->
+  <path d="M2 15C2 7.8203 7.8203 2 15 2H453C460.18 2 466 7.8203 466 15V39H2V15Z" fill="#080A0F"/>
+  <line x1="2" y1="39" x2="466" y2="39" stroke="#1E2430" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="22" cy="20" r="5" fill="#FF5F56"/>
+  <circle cx="38" cy="20" r="5" fill="#FFBD2E"/>
+  <circle cx="54" cy="20" r="5" fill="#27C93F"/>
+
+  <!-- Active File Tab -->
+  <rect x="74" y="8" width="194" height="31" rx="6" fill="#0D1117" stroke="#1E2430" stroke-width="1"/>
+  <rect x="75" y="37" width="192" height="3" fill="#0D1117"/>
+  <!-- Mini TS Badge -->
+  <rect x="85" y="16" width="15" height="15" rx="3" fill="#3178C6"/>
+  <text x="92.5" y="26.5" text-anchor="middle" class="sans" font-size="8.5" font-weight="800" fill="#FFFFFF">TS</text>
+  <text x="107" y="27" class="mono" font-size="11.2" font-weight="600" fill="#E6EDF3">edwin.engineer.ts</text>
+
+  <!-- Strict Mode Pill -->
+  <rect x="364" y="11" width="88" height="19" rx="9.5" fill="#0D2038" stroke="#3178C6" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="408" y="24" text-anchor="middle" class="mono" font-size="9.8" font-weight="600" fill="#79C0FF">strict: true</text>
+
+  <!-- Line Numbers -->
+  <g class="mono" font-size="11.2" fill="#484F58" text-anchor="end">
+    <text x="30" y="63">01</text>
+    <text x="30" y="81">02</text>
+    <text x="30" y="99">03</text>
+    <text x="30" y="117">04</text>
+    <text x="30" y="135">05</text>
+    <text x="30" y="153">06</text>
+    <text x="30" y="171">07</text>
+    <text x="30" y="189">08</text>
+    <text x="30" y="207">09</text>
+    <text x="30" y="225">10</text>
+    <text x="30" y="243">11</text>
+    <text x="30" y="261">12</text>
+    <text x="30" y="279">13</text>
+    <text x="30" y="297">14</text>
+    <text x="30" y="315">15</text>
+    <text x="30" y="333">16</text>
+  </g>
+
+  <!-- TypeScript / NestJS Code Content -->
+  <g class="mono" font-size="11.8">
+    <text x="44" y="63">
+      <tspan fill="#FF7B72">import</tspan><tspan fill="#E6EDF3"> { </tspan><tspan fill="#FFA657">Injectable</tspan><tspan fill="#E6EDF3"> } </tspan><tspan fill="#FF7B72">from</tspan><tspan fill="#A5D6FF"> '@nestjs/common'</tspan><tspan fill="#8B949E">;</tspan>
+    </text>
+
+    <text x="44" y="99">
+      <tspan fill="#EC1F64">@Injectable</tspan><tspan fill="#E6EDF3">()</tspan>
+    </text>
+
+    <text x="44" y="117">
+      <tspan fill="#FF7B72">export class</tspan><tspan fill="#79C0FF" font-weight="700"> EdwinAvila</tspan><tspan fill="#E6EDF3"> {</tspan>
+    </text>
+
+    <text x="44" y="135">
+      <tspan fill="#FF7B72">&#160;&#160;readonly</tspan><tspan fill="#E6EDF3"> role = </tspan><tspan fill="#A5D6FF">'Backend TS Engineer'</tspan><tspan fill="#8B949E">;</tspan>
+    </text>
+
+    <text x="44" y="153">
+      <tspan fill="#FF7B72">&#160;&#160;readonly</tspan><tspan fill="#E6EDF3"> core = [</tspan><tspan fill="#A5D6FF">'TypeScript'</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">'JavaScript'</tspan><tspan fill="#E6EDF3">];</tspan>
+    </text>
+
+    <text x="44" y="171">
+      <tspan fill="#FF7B72">&#160;&#160;readonly</tspan><tspan fill="#E6EDF3"> apis = [</tspan><tspan fill="#A5D6FF">'Node'</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">'Express'</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#FF7B9C">'NestJS'</tspan><tspan fill="#E6EDF3">];</tspan>
+    </text>
+
+    <text x="44" y="189">
+      <tspan fill="#FF7B72">&#160;&#160;readonly</tspan><tspan fill="#E6EDF3"> data = [</tspan><tspan fill="#A5D6FF">'Postgres'</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">'MySQL'</tspan><tspan fill="#8B949E">, </tspan><tspan fill="#A5D6FF">'Redis'</tspan><tspan fill="#E6EDF3">];</tspan>
+    </text>
+
+    <text x="44" y="207">
+      <tspan fill="#FF7B72">&#160;&#160;readonly</tspan><tspan fill="#E6EDF3"> ai&#160;&#160; = </tspan><tspan fill="#FF7B9C">'Antigravity · CLI Agents'</tspan><tspan fill="#8B949E">;</tspan>
+    </text>
+
+    <text x="44" y="243">
+      <tspan fill="#FF7B72">&#160;&#160;async</tspan><tspan fill="#D2A8FF"> build</tspan><tspan fill="#E6EDF3">(spec: </tspan><tspan fill="#79C0FF">Spec</tspan><tspan fill="#E6EDF3">): </tspan><tspan fill="#79C0FF">Promise</tspan><tspan fill="#E6EDF3">&lt;</tspan><tspan fill="#7EE787">CleanAPI</tspan><tspan fill="#E6EDF3">&gt; {</tspan>
+    </text>
+
+    <text x="44" y="261">
+      <tspan fill="#FF7B72">&#160;&#160;&#160;&#160;return</tspan><tspan fill="#79C0FF"> this</tspan><tspan fill="#E6EDF3">.</tspan><tspan fill="#D2A8FF">architect</tspan><tspan fill="#E6EDF3">(spec)</tspan>
+    </text>
+
+    <text x="44" y="279">
+      <tspan fill="#E6EDF3">&#160;&#160;&#160;&#160;&#160;&#160;.</tspan><tspan fill="#D2A8FF">enforceTypeSafety</tspan><tspan fill="#E6EDF3">()</tspan>
+    </text>
+
+    <text x="44" y="297">
+      <tspan fill="#E6EDF3">&#160;&#160;&#160;&#160;&#160;&#160;.</tspan><tspan fill="#D2A8FF">accelerateWithAgents</tspan><tspan fill="#E6EDF3">();</tspan>
+    </text>
+
+    <text x="44" y="315" fill="#E6EDF3">&#160;&#160;}</text>
+
+    <text x="44" y="333">
+      <tspan fill="#E6EDF3">}</tspan><tspan fill="#EC1F64" class="cursor"> &#9611;</tspan>
+    </text>
+  </g>
+
+  <!-- IDE Bottom Status Bar -->
+  <path d="M2 356H466V377C466 384.18 460.18 390 453 390H15C7.8203 390 2 384.18 2 377V356Z" fill="#080A0F"/>
+  <line x1="2" y1="356" x2="466" y2="356" stroke="#1E2430" stroke-width="1"/>
+  <rect x="14" y="364" width="52" height="18" rx="4" fill="#EC1F64"/>
+  <text x="40" y="376.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="700" fill="#FFFFFF">main*</text>
+  <text x="76" y="376.5" class="mono" font-size="10.2" fill="#8B949E">TypeScript 5.x · Node.js LTS</text>
+  <circle cx="348" cy="373" r="3.5" fill="#10B981" class="liveDot"/>
+  <text x="358" y="376.5" class="mono" font-size="10.2" fill="#34D399">Agent: Connected</text>
+
+  <!-- ========================================================= -->
+  <!-- TOP-RIGHT CARD: AI-Augmented Engineering Pipeline         -->
+  <!-- ========================================================= -->
+  <rect x="483" y="1" width="416" height="188" rx="14" fill="url(#cardBg)" stroke="url(#rightTopBorder)" stroke-width="1.5"/>
+  <rect x="484" y="2" width="414" height="186" rx="13" fill="url(#agentGlow)"/>
+
+  <!-- Eyebrow -->
+  <rect x="503" y="17" width="172" height="20" rx="10" fill="#270A17" stroke="#EC1F64" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="589" y="30.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FF6B98" letter-spacing="0.6">AI-AUGMENTED WORKFLOW</text>
+
+  <text x="503" y="56" class="sans" font-size="16" font-weight="800" fill="#F0F6FC">Autonomous Agent Orchestration</text>
+  <text x="503" y="73" class="sans" font-size="11.5" fill="#8B949E">Shipping faster with Antigravity, IDE &amp; CLI coding agents</text>
+
+  <!-- 3-Stage Pipeline Boxes -->
+  <!-- Stage 1 -->
+  <rect x="503" y="88" width="108" height="60" rx="9" fill="#0B0F17" stroke="#262E3D" stroke-width="1.2"/>
+  <text x="513" y="106" class="mono" font-size="9.5" font-weight="700" fill="#79C0FF">01 · ARCHITECT</text>
+  <text x="513" y="123" class="sans" font-size="11.2" font-weight="600" fill="#E6EDF3">Specs &amp; DTOs</text>
+  <text x="513" y="138" class="sans" font-size="10" fill="#8B949E">System design</text>
+
+  <!-- Animated Connector 1 -> 2 -->
+  <line x1="613" y1="118" x2="635" y2="118" stroke="#EC1F64" stroke-width="2" class="flow"/>
+
+  <!-- Stage 2 (Highlighted) -->
+  <rect x="637" y="88" width="108" height="60" rx="9" fill="#180A14" stroke="#EC1F64" stroke-width="1.5" class="agentBox"/>
+  <text x="647" y="106" class="mono" font-size="9.5" font-weight="700" fill="#FF6B98">02 · AGENTS</text>
+  <text x="647" y="123" class="sans" font-size="11.2" font-weight="600" fill="#FFFFFF">IDE &amp; CLI Exec</text>
+  <text x="647" y="138" class="sans" font-size="10" fill="#F0B8C8">Code &amp; refactor</text>
+
+  <!-- Animated Connector 2 -> 3 -->
+  <line x1="747" y1="118" x2="769" y2="118" stroke="#10B981" stroke-width="2" class="flow"/>
+
+  <!-- Stage 3 -->
+  <rect x="771" y="88" width="108" height="60" rx="9" fill="#0B0F17" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="781" y="106" class="mono" font-size="9.5" font-weight="700" fill="#34D399">03 · VERIFY</text>
+  <text x="781" y="123" class="sans" font-size="11.2" font-weight="600" fill="#E6EDF3">Strict Types</text>
+  <text x="781" y="138" class="sans" font-size="10" fill="#8B949E">Review &amp; tests</text>
+
+  <!-- Bottom Takeaway -->
+  <path d="M507 165L512 158V163H516L511 170V165H507Z" fill="#EC1F64"/>
+  <text x="523" y="168" class="sans" font-size="11.2" font-weight="500" fill="#C9D1D9">Human architecture + strict TS types + agent velocity</text>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM-RIGHT CARD: Backend Focus & Trajectory             -->
+  <!-- ========================================================= -->
+  <rect x="483" y="203" width="416" height="188" rx="14" fill="url(#cardBg)" stroke="url(#rightBotBorder)" stroke-width="1.5"/>
+
+  <!-- Eyebrow -->
+  <rect x="503" y="219" width="164" height="20" rx="10" fill="#0D1F36" stroke="#3178C6" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="585" y="232.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#79C0FF" letter-spacing="0.6">CURRENT TRAJECTORY</text>
+
+  <text x="503" y="257" class="sans" font-size="16" font-weight="800" fill="#F0F6FC">TypeScript Backend Specialization</text>
+
+  <!-- Row 1: TS & Node -->
+  <rect x="503" y="270" width="376" height="32" rx="7" fill="#080B10" stroke="#1E2532" stroke-width="1"/>
+  <rect x="503" y="270" width="4" height="32" rx="2" fill="#3178C6"/>
+  <text x="517" y="290" class="sans" font-size="11.6" font-weight="600" fill="#E6EDF3">TypeScript · JavaScript · Node.js</text>
+  <rect x="787" y="277" width="82" height="18" rx="9" fill="#0D2038"/>
+  <text x="828" y="289.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#79C0FF">CORE FOCUS</text>
+
+  <!-- Row 2: Express -> NestJS -->
+  <rect x="503" y="309" width="376" height="32" rx="7" fill="#080B10" stroke="#2D1623" stroke-width="1"/>
+  <rect x="503" y="309" width="4" height="32" rx="2" fill="#EC1F64"/>
+  <text x="517" y="329" class="sans" font-size="11.6" font-weight="600" fill="#E6EDF3">
+    Express.js <tspan fill="#EC1F64">&#8594;</tspan> <tspan fill="#FF7B9C" font-weight="700">NestJS</tspan> <tspan fill="#8B949E" font-weight="400">Architecture</tspan>
+  </text>
+  <rect x="787" y="316" width="82" height="18" rx="9" fill="#2A0B18"/>
+  <text x="828" y="328.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#FF6B98">LEVELING UP</text>
+
+  <!-- Row 3: Data & Infra -->
+  <rect x="503" y="348" width="376" height="32" rx="7" fill="#080B10" stroke="#1E2532" stroke-width="1"/>
+  <rect x="503" y="348" width="4" height="32" rx="2" fill="#10B981"/>
+  <text x="517" y="368" class="sans" font-size="11.6" font-weight="600" fill="#E6EDF3">PostgreSQL · MySQL · Redis · Docker</text>
+  <rect x="787" y="355" width="82" height="18" rx="9" fill="#08241B"/>
+  <text x="828" y="367.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#34D399">FOUNDATION</text>
+</svg>
